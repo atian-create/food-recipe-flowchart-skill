@@ -1,0 +1,4 @@
+interface:
+  display_name: "Food Recipe Flowchart"
+  short_description: "Turn dishes into hand-drawn recipe flowcharts."
+  default_prompt: "Use $food-recipe-flowchart to turn 宫保鸡丁 into a hand-drawn recipe flowchart."
